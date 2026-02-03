@@ -1,0 +1,14 @@
+analytics_opt_in: true
+store:
+  database: /workspaces/customer-satisfaction-mlops/.zenml_config/local_stores/default_zen_store/zenml.db
+  driver: sqlite
+  max_overflow: 20
+  pool_pre_ping: true
+  pool_size: 20
+  secrets_store:
+    type: sql
+  ssl_verify_server_cert: false
+  type: sql
+  url: sqlite:////workspaces/customer-satisfaction-mlops/.zenml_config/local_stores/default_zen_store/zenml.db
+user_id: 689ec5a5-f0ab-4aa3-b605-db565efefcc1
+version: 0.45.6
